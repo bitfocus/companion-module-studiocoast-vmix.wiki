@@ -1,5 +1,3 @@
-# vMix Actions
-
 ## Audio
 
 ## Browser
